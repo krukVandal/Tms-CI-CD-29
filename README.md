@@ -56,3 +56,8 @@ ChatOps — интеграция инструментов DevOps с чат‑п�
  - Slack
 
 # 6: Зарегистрировался в gitlab и настроил уведомления через бота в телеграмм.
+
+<img width="1920" height="917" alt="image" src="https://github.com/user-attachments/assets/03a9a0b4-4731-40d3-bff0-98467ac5cf28" />
+
+# 7: 
+
