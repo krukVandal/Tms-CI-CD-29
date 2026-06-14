@@ -60,4 +60,7 @@ ChatOps — интеграция инструментов DevOps с чат‑п�
 <img width="1920" height="917" alt="image" src="https://github.com/user-attachments/assets/03a9a0b4-4731-40d3-bff0-98467ac5cf28" />
 
 # 7: 
+- Ссылка на gitlab проект -- https://gitlab.com/krukVandal/less-29-task-7 --
+
+<img width="1170" height="2532" alt="image" src="https://github.com/user-attachments/assets/63b8774a-f01b-4546-8d9b-e931586dda7f" />
 
